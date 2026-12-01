@@ -1,4 +1,4 @@
-<img width="100%" src="./banner.jpg" alt="Banner Giovanna Ferreira Campos" />
+<img width="100%" src="./Imagem%20do%20WhatsApp%202026-12-01%20%C3%A0s%2015.23.03.jpeg" alt="Banner Giovanna Ferreira Campos" />
 
 # Estudante de Desenvolvimento de Sistemas | Full-Stack em formação
 
